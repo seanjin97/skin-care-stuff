@@ -19,6 +19,10 @@
 - [Safety](docs/safety.md): irritation and recovery.
 - [References](docs/references.md): evidence and verification.
 
+## Design
+
+- Read [design guide](docs/design/README.md) before changing UI; follow its tokens, components, layout and accessibility requirements.
+
 ## Implementation
 
 - Keep docs and `src/routine.ts` aligned; discuss substantive treatment changes before implementing.
