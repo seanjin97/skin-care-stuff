@@ -2,23 +2,23 @@
 
 ## Colours
 
-| Semantic name | Hex | Usage |
-| --- | --- | --- |
-| canvas | #111815 | Page background |
-| surface | #202A24 | Cards |
-| control | #29372E | Inactive buttons |
-| border | #43534A | Card borders and dividers |
-| control-border | #617368 | Control borders |
-| foreground | #F3F7F4 | Default text |
-| white | #FFFFFF | Control and treatment text |
-| muted | #C4D4CA | Supporting text |
-| supporting | #E1EEE5 | Phase notes and safety copy |
-| accent | #A2EFBD | Selection, focus, step numbers |
-| accent-foreground | #102218 | Text on accent |
-| retinol | #4B356C | Retinol tiles |
-| bha | #174D65 | BHA tiles |
-| azelaic | #60451E | Azelaic acid tiles |
-| recovery | #294737 | Recovery tiles |
+| Semantic name     | Hex     | Usage                          |
+| ----------------- | ------- | ------------------------------ |
+| canvas            | #111815 | Page background                |
+| surface           | #202A24 | Cards                          |
+| control           | #29372E | Inactive buttons               |
+| border            | #43534A | Card borders and dividers      |
+| control-border    | #617368 | Control borders                |
+| foreground        | #F3F7F4 | Default text                   |
+| white             | #FFFFFF | Control and treatment text     |
+| muted             | #C4D4CA | Supporting text                |
+| supporting        | #E1EEE5 | Phase notes and safety copy    |
+| accent            | #A2EFBD | Selection, focus, step numbers |
+| accent-foreground | #102218 | Text on accent                 |
+| retinol           | #4B356C | Retinol tiles                  |
+| bha               | #174D65 | BHA tiles                      |
+| azelaic           | #60451E | Azelaic acid tiles             |
+| recovery          | #294737 | Recovery tiles                 |
 
 - Pair accent backgrounds with dark accent-foreground text; treatment backgrounds with white text.
 - Use explicit foreground/background pairings; never inherit an unknown foreground.

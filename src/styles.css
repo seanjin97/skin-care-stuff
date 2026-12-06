@@ -1,2 +1,28 @@
-@import "tailwindcss";
-:root{font-family:system-ui,-apple-system,sans-serif;color:#f3f7f4;background:#111815;color-scheme:dark;font-synthesis:none}body{margin:0;min-width:320px}button{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a2efbd;outline-offset:4px}::selection{background:#a2efbd;color:#111815}
+@import 'tailwindcss';
+:root {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: #f3f7f4;
+  background: #111815;
+  color-scheme: dark;
+  font-synthesis: none;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+button {
+  cursor: pointer;
+}
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #a2efbd;
+  outline-offset: 4px;
+}
+::selection {
+  background: #a2efbd;
+  color: #111815;
+}
