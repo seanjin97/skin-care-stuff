@@ -1,0 +1,18 @@
+# References
+
+Sources reviewed 2026-12-07.
+
+- [AAD: Retinoid or retinol?](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol) — texture, tone, gradual adoption and sun protection.
+- [AAD: Acne diagnosis and treatment](https://www.aad.org/public/diseases/acne/derm-treat/treat) — azelaic acid, salicylic acid, retinoids and moisturizer buffering.
+- [AAD: Acne clinical guideline](https://www.aad.org/member/clinical-quality/guidelines/acne) — evidence-based treatment recommendations, not proof of a specific cosmetic formula.
+- [DermNet: Topical retinoids](https://dermnetnz.org/topics/topical-retinoids) — uses, adverse effects and precautions.
+- [DermNet: Azelaic acid](https://dermnetnz.org/topics/azelaic-acid) — mechanism and clinical uses.
+- [DermNet: Salicylic acid](https://dermnetnz.org/topics/salicylic-acid) — keratolysis and precautions.
+- [AAD: Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) — avoid overlapping irritating actives.
+
+## Evidence rules
+
+- Distinguish general clinical evidence from product-specific efficacy and individual tolerance.
+- The exact weekly schedule is a conservative project choice, not a clinically validated protocol.
+- Product inventory is user-reported; manufacturer confirmation of YEOUTH strength and mask formula remains outstanding.
+- Reverify sources and add citations when introducing material scientific claims.
