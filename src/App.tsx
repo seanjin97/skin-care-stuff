@@ -3,15 +3,32 @@ import { days,phases,morning,nights,products,type Night } from './routine';
 const tones:Record<Night,string>={Azelaic:'bg-[#60451e] text-white',Recovery:'bg-[#294737] text-white',Retinol:'bg-[#4b356c] text-white',BHA:'bg-[#174d65] text-white'};
 const panel='rounded-2xl border border-[#43534a] bg-[#202a24] p-4 sm:p-6';
 const control='rounded-xl border border-[#617368] px-3 py-3 text-sm font-semibold text-white';
-function read<T,>(key:string,fallback:T):T{try{const v=localStorage.getItem(key);return v?JSON.parse(v) as T:fallback}catch{return fallback}}
+const phaseKey = 'skin-routine-phase-v3';
+const previousPhaseKey = 'skin-routine-phase-v2';
+const establishTolerance = 1;
+
+function initialPhase(): number {
+ try {
+  const saved = localStorage.getItem(phaseKey);
+  const raw = saved ?? localStorage.getItem(previousPhaseKey);
+  if (raw === null) return establishTolerance;
+  const phase: unknown = JSON.parse(raw);
+  const minimum = saved === null ? establishTolerance : 0;
+  return typeof phase === 'number' && Number.isInteger(phase) && phase >= minimum && phase < phases.length
+   ? phase
+   : establishTolerance;
+ } catch {
+  return establishTolerance;
+ }
+}
 function monday(d:Date){const result=new Date(d);result.setDate(d.getDate()-((d.getDay()+6)%7));return result}
 function App(){
- const [phase,setPhase]=useState(()=>{const n=read('skin-routine-phase-v2',0);return Number.isInteger(n)&&n>=0&&n<phases.length?n:0});
+ const [phase,setPhase]=useState(initialPhase);
  const [day,setDay]=useState(()=> (new Date().getDay()+6)%7);
  const [week,setWeek]=useState(0);
  const [period,setPeriod]=useState<'am'|'pm'>(()=>new Date().getHours()<17?'am':'pm');
  const [storageError,setStorageError]=useState(false);
- useEffect(()=>{try{localStorage.setItem('skin-routine-phase-v2',JSON.stringify(phase));}catch{setStorageError(true)}},[phase]);
+ useEffect(()=>{try{localStorage.setItem(phaseKey,JSON.stringify(phase));localStorage.removeItem(previousPhaseKey);}catch{setStorageError(true)}},[phase]);
  const start=monday(new Date());start.setDate(start.getDate()+week*7);const selected=new Date(start);selected.setDate(start.getDate()+day);
  const active=phases[phase];const night=active.nights[day];
  const steps=period==='am'?morning:nights[night];
