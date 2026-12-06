@@ -1,18 +1,17 @@
 # Progression
 
-- Current direction: adopt retinol and build tolerance; no mandatory baseline waiting phase if skin is healthy and strength is suitable.
-- The site currently retains a baseline reference phase; it is a fallback, not a mandatory acknowledgement or tracking step.
-- Example weekly rotation (matching current treatment phases):
+The site opens in **Establish tolerance** on each page load. Use this phase to introduce a suitable retinol once weekly while skin is comfortable. You can select **Current routine** for the baseline schedule.
 
 | Phase | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Establish (weeks 1–4) | AZA | Rest | AZA | RET | Rest | AZA | Rest |
+| Establish (weeks 1–4) | Rest | AZA | Rest | AZA | Rest | AZA | RET |
 | Build (weeks 5–8) | RET | Rest | AZA | Rest | RET | Rest | AZA |
 | Optional BHA (weeks 9–12+) | RET | Rest | AZA | BHA | Rest | RET | Rest |
 
-- AZA = azelaic acid; RET = retinol; Rest = hydration/recovery.
-- Week labels are illustrative, not deadlines. Shift days while preserving spacing.
-- Increase only after several weeks without persistent dryness, redness, burning or peeling.
-- Stay at a lower frequency if comfortable; BHA is not mandatory.
+- AZA means azelaic acid, RET means retinol, and Rest means hydration and recovery.
+- Week labels are illustrative. Shift days while preserving spacing.
+- Select **Build tolerance** manually only after several weeks without persistent dryness, redness, burning or peeling.
+- If you used retinol on Sunday and then switch to **Build tolerance**, use the recovery routine on the immediately following Monday. Friday is the next scheduled retinol night.
+- Stay at a lower frequency if comfortable. BHA is optional.
 - For irritation, pause or regress per [safety](safety.md). Do not compensate for missed nights.
-- Product strength remains unverified; a prior application does not prove tolerance.
+- Product strength remains unverified. A prior application does not prove tolerance.

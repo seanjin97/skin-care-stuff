@@ -3,8 +3,8 @@ export type Step = { name:string; detail:string; optional?:boolean };
 export const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
 export const phases: {title:string; period:string; note:string; nights:Night[]}[] = [
  {title:'Current routine',period:'Baseline',note:'Continue your tolerated routine while confirming the retinol concentration.',nights:Array(7).fill('Azelaic') as Night[]},
- {title:'Establish tolerance',period:'Weeks 1–4',note:'Start retinol once weekly only after confirming a suitable low strength. No BHA yet.',nights:['Azelaic','Recovery','Azelaic','Retinol','Recovery','Azelaic','Recovery']},
- {title:'Build tolerance',period:'Weeks 5–8',note:'Increase to twice weekly only if there is no irritation. Stay at the previous phase if needed.',nights:['Retinol','Recovery','Azelaic','Recovery','Retinol','Recovery','Azelaic']},
+ {title:'Establish tolerance',period:'Weeks 1–4',note:'Start retinol once weekly only after confirming a suitable low strength. No BHA yet.',nights:['Recovery','Azelaic','Recovery','Azelaic','Recovery','Azelaic','Retinol']},
+ {title:'Build tolerance',period:'Weeks 5–8',note:'Increase to twice weekly only if there is no irritation. If switching after Sunday retinol, keep Monday as recovery. Stay at the previous phase if needed.',nights:['Retinol','Recovery','Azelaic','Recovery','Retinol','Recovery','Azelaic']},
  {title:'Optional pore care',period:'Weeks 9–12+',note:'Introduce BHA once weekly only if congestion remains and the skin barrier is comfortable.',nights:['Retinol','Recovery','Azelaic','BHA','Recovery','Retinol','Recovery']},
 ];
 export const morning:Step[]=[{name:'Cleanser',detail:'Gentle cleanse.'},{name:'Hyaluronic acid',detail:'Apply to slightly damp skin.'},{name:'Moisturizer',detail:'Light on the T-zone, more on dry cheeks.'},{name:'Sunblock',detail:'Broad-spectrum SPF 50+. Reapply outdoors and after heavy sweating.'}];
