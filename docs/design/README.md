@@ -16,7 +16,7 @@
 
 ## Implementation
 
-- Current values are grounded in src/styles.css and src/App.tsx.
-- Prefer semantic Tailwind 4 CSS-first theme tokens for future changes; migrate existing literals in a separate refactor without visual changes.
+- Define palette and eyebrow tracking tokens in the CSS-first `@theme` in `src/styles.css`. Use the generated utilities in the UI.
+- Reuse the class groups in `src/App.tsx` for panels, headings, supporting text and controls. Selectable controls use `aria-pressed` for both appearance and accessibility.
 - Extract shared components when repetition warrants it; no extra UI library or Storybook for now.
 - Update this guide when the design changes.
