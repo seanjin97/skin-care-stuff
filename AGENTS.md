@@ -24,6 +24,6 @@
 - Keep docs and `src/routine.ts` aligned; discuss substantive treatment changes before implementing.
 - Preserve React, TypeScript, Tailwind CSS, Vite, Node 26 and pnpm 12.
 - Static GitHub Pages site; no backend. Mobile-first, high-contrast UI.
-- Store only selected phase locally; do not collect health data.
+- Keep the selected phase in React state for the current page. Avoid collecting health data.
 - Run `pnpm typecheck` and `pnpm build` for code changes; report unverified checks.
 - Use concise bullets and cross-references; this is the canonical agent guide. CLAUDE.md is a symlink.

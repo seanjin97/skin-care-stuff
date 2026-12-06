@@ -13,7 +13,7 @@ pnpm preview
 ```
 
 - GitHub Pages deployment workflow runs on master; build output: dist/.
-- Browser timezone; manually selected treatment phase saved locally.
+- The schedule uses the browser timezone. Each page load starts in Establish tolerance.
 - No acknowledgement gate, checklist or progress tracking.
 - [AGENTS.md](AGENTS.md) indexes the skincare strategy and maintenance rules.
 - YEOUTH retinol strength and overnight mask ingredients remain unconfirmed.

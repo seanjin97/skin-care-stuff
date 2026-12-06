@@ -1,6 +1,6 @@
 # Progression
 
-The site opens in **Establish tolerance** on first use. Use this phase to introduce a suitable retinol once weekly while skin is comfortable. You can select **Current routine** for the baseline schedule or return to a previously selected phase.
+The site opens in **Establish tolerance** on each page load. Use this phase to introduce a suitable retinol once weekly while skin is comfortable. You can select **Current routine** for the baseline schedule.
 
 | Phase | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 | --- | --- | --- | --- | --- | --- | --- | --- |
