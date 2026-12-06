@@ -1,14 +1,19 @@
 import { useState } from 'react';
 import { days, phases, morning, nights, products, type Night } from './routine';
 const tones: Record<Night, string> = {
-  Azelaic: 'bg-[#60451e] text-white',
-  Recovery: 'bg-[#294737] text-white',
-  Retinol: 'bg-[#4b356c] text-white',
-  BHA: 'bg-[#174d65] text-white',
+  Azelaic: 'bg-azelaic',
+  Recovery: 'bg-recovery',
+  Retinol: 'bg-retinol',
+  BHA: 'bg-bha',
 };
-const panel = 'rounded-2xl border border-[#43534a] bg-[#202a24] p-4 sm:p-6';
+
+const panel = 'rounded-2xl border border-border bg-surface p-4 sm:p-6';
+const sectionHeading = 'text-xl font-semibold';
+const mutedText = 'text-sm text-muted';
 const control =
-  'rounded-xl border border-[#617368] px-3 py-3 text-sm font-semibold text-white';
+  'rounded-xl border border-control-border px-3 py-3 text-sm font-semibold text-white';
+const selectableControl = `${control} bg-control aria-pressed:bg-accent aria-pressed:text-accent-foreground`;
+
 const establishTolerance = 1;
 function monday(d: Date) {
   const result = new Date(d);
@@ -32,21 +37,21 @@ function App() {
   return (
     <main className="mx-auto max-w-5xl space-y-6 px-4 py-8 sm:px-8 sm:py-12">
       <header className="space-y-3">
-        <p className="text-xs font-bold tracking-[.25em] text-[#a2efbd]">
+        <p className="text-xs font-bold tracking-eyebrow text-accent">
           PERSONAL SKINCARE / 01
         </p>
         <h1 className="text-5xl font-semibold tracking-tight sm:text-7xl">
-          Glass skin<span className="text-[#a2efbd]">.</span>
+          Glass skin<span className="text-accent">.</span>
         </h1>
-        <p className="text-[#c4d4ca]">
+        <p className="text-muted">
           Combination skin · Retinoid-sensitive · Hydrate, refine, protect.
         </p>
       </header>
       <section className={panel} aria-labelledby="phase">
-        <h2 id="phase" className="text-xl font-semibold">
+        <h2 id="phase" className={sectionHeading}>
           Treatment progression
         </h2>
-        <p className="mt-1 text-sm text-[#c4d4ca]">
+        <p className={`mt-1 ${mutedText}`}>
           Advance manually, based on tolerance rather than the calendar.
         </p>
         <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
@@ -55,18 +60,18 @@ function App() {
               key={p.title}
               aria-pressed={phase === i}
               onClick={() => setPhase(i)}
-              className={`${control} text-left ${phase === i ? 'bg-[#a2efbd] !text-[#102218]' : 'bg-[#29372e]'}`}
+              className={`${selectableControl} text-left`}
             >
               <span className="block text-xs opacity-90">{p.period}</span>
               {p.title}
             </button>
           ))}
         </div>
-        <p className="mt-4 text-sm text-[#e1eee5]">{active.note}</p>
+        <p className="mt-4 text-sm text-supporting">{active.note}</p>
       </section>
       <section className={panel} aria-labelledby="schedule">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 id="schedule" className="text-xl font-semibold">
+          <h2 id="schedule" className={sectionHeading}>
             Weekly schedule
           </h2>
           <div className="flex gap-2">
@@ -95,7 +100,7 @@ function App() {
             </button>
           </div>
         </div>
-        <p className="my-3 text-sm text-[#c4d4ca]">
+        <p className={`my-3 ${mutedText}`}>
           Week of{' '}
           {start.toLocaleDateString(undefined, {
             day: 'numeric',
@@ -116,7 +121,7 @@ function App() {
                   setDay(i);
                   setPeriod('pm');
                 }}
-                className={`rounded-xl border p-3 text-left sm:text-center ${tones[active.nights[i]]} ${day === i ? 'border-white ring-2 ring-[#a2efbd]' : 'border-transparent'}`}
+                className={`rounded-xl border p-3 text-left sm:text-center text-white ${tones[active.nights[i]]} ${day === i ? 'border-white ring-2 ring-accent' : 'border-transparent'}`}
               >
                 <span className="block text-xs">
                   {name.slice(0, 3)} · {d.getDate()}
@@ -131,8 +136,8 @@ function App() {
       </section>
       <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
         <section className={panel}>
-          <h2 className="text-xl font-semibold">{days[day]}'s routine</h2>
-          <p className="mt-1 text-sm text-[#c4d4ca]">
+          <h2 className={sectionHeading}>{days[day]}'s routine</h2>
+          <p className={`mt-1 ${mutedText}`}>
             {selected.toLocaleDateString(undefined, {
               day: 'numeric',
               month: 'long',
@@ -144,7 +149,7 @@ function App() {
                 key={p}
                 aria-pressed={period === p}
                 onClick={() => setPeriod(p)}
-                className={`${control} flex-1 ${period === p ? 'bg-[#a2efbd] !text-[#102218]' : 'bg-[#29372e]'}`}
+                className={`${selectableControl} flex-1`}
               >
                 {p === 'am' ? '☀ Morning' : '☾ Evening'}
               </button>
@@ -155,10 +160,10 @@ function App() {
               {period === 'am' ? 'Daily protection' : `${night} night`}
             </h3>
           </div>
-          <ol className="mt-3 divide-y divide-[#43534a]">
+          <ol className="mt-3 divide-y divide-border">
             {steps.map((s, i) => (
               <li key={i} className="flex items-start gap-3 py-4">
-                <span className="mt-0.5 w-6 shrink-0 text-sm font-semibold text-[#a2efbd]">
+                <span className="mt-0.5 w-6 shrink-0 text-sm font-semibold text-accent">
                   {i + 1}.
                 </span>
                 <span>
@@ -166,7 +171,7 @@ function App() {
                     {s.name}
                     {s.optional ? ' (optional)' : ''}
                   </span>
-                  <span className="mt-1 block text-sm leading-relaxed text-[#c4d4ca]">
+                  <span className={`mt-1 block leading-relaxed ${mutedText}`}>
                     {s.detail}
                   </span>
                 </span>
@@ -176,10 +181,8 @@ function App() {
         </section>
         <aside className="space-y-6">
           <section className={panel}>
-            <h2 className="text-xl font-semibold text-[#a2efbd]">
-              Barrier first
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#e1eee5]">
+            <h2 className={`${sectionHeading} text-accent`}>Barrier first</h2>
+            <p className="mt-3 text-sm leading-relaxed text-supporting">
               If tretinoin has caused irritation, retinol can be gentler, but
               the YEOUTH concentration is unconfirmed. Prefer verified
               low-strength retinol. Do not combine BHA and retinol initially.
@@ -188,21 +191,21 @@ function App() {
             </p>
           </section>
           <section className={panel}>
-            <h2 className="text-xl font-semibold">Product library</h2>
-            <div className="mt-2 divide-y divide-[#43534a]">
+            <h2 className={sectionHeading}>Product library</h2>
+            <div className="mt-2 divide-y divide-border">
               {products.map(([name, desc]) => (
                 <details key={name} className="py-3">
                   <summary className="cursor-pointer font-medium">
                     {name}
                   </summary>
-                  <p className="mt-2 text-sm text-[#c4d4ca]">{desc}</p>
+                  <p className={`mt-2 ${mutedText}`}>{desc}</p>
                 </details>
               ))}
             </div>
           </section>
         </aside>
       </div>
-      <footer className="text-center text-sm text-[#c4d4ca]">
+      <footer className={`text-center ${mutedText}`}>
         Routine reference · No progress tracking · Consistency over intensity.
       </footer>
     </main>
