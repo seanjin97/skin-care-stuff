@@ -8,4 +8,5 @@
 - Minimize: avoid redundant products and simultaneous new actives.
 - Success: comfortable, hydrated skin and gradual improvement, not poreless perfection.
 - Retinol may be gentler than tretinoin, but tolerance is not guaranteed; formulation and strength matter.
+- Establish a comfortable retinol frequency before increasing exposure or introducing BHA; daily use is not an obligatory target. Change only one active variable at a time.
 - See [progression](progression.md) and [safety](safety.md).

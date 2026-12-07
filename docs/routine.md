@@ -10,9 +10,9 @@
 ## Evening
 
 - Azelaic night: cleanse → azelaic acid 10% → moisturizer.
-- Retinol night: cleanse → dry fully → thin moisturizer layer → small pea-sized amount of suitable retinol for entire face (follow label) → moisturizer.
+- Retinol night: only on comfortable, intact skin with verified suitable low-strength retinol; otherwise use recovery. Cleanse → dry fully → thin bland moisturizer layer, let settle → thin retinol layer (about one pea for the entire face, or verified formula's advised amount) → moisturizer.
 - Recovery night: cleanse → hyaluronic acid → moisturizer.
 - BHA night (optional later): cleanse → 2% BHA on dry, congested areas → hyaluronic acid → moisturizer.
 - Overnight mask: optional every 2–3 days on recovery nights if compatible; follow label.
-- Avoid eyelids, lip corners and nose creases with retinol. Skip other actives on retinol nights initially.
+- Avoid eyelids, lip corners, nose creases and irritated skin with retinol. Skip azelaic acid, BHA and other potentially irritating treatment actives on retinol nights initially. No fixed waiting time is required beyond allowing skin to dry and layers to settle.
 - See [progression](progression.md) for allocation and [safety](safety.md) for exceptions.
