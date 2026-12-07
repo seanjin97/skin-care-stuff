@@ -29,5 +29,6 @@
 - Preserve React, TypeScript, Tailwind CSS, Vite, Node 26 and pnpm 12.
 - Static GitHub Pages site; no backend. Mobile-first, high-contrast UI.
 - Keep the selected phase in React state for the current page. Avoid collecting health data.
-- Run `pnpm typecheck` and `pnpm build` for code changes; report unverified checks.
+- Run `pnpm typecheck`, `pnpm test` and `pnpm build` for code changes; report unverified checks.
+- Tests cover behaviour (Testing Library, queried by role) and treatment rules in `src/routine.test.ts`; skip snapshot, styling and mock-heavy tests.
 - Use concise bullets and cross-references; this is the canonical agent guide. CLAUDE.md is a symlink.

@@ -8,6 +8,7 @@ Static skincare reference site: React 19, TypeScript, Vite, Tailwind CSS 4, Node
 pnpm install
 pnpm dev
 pnpm typecheck
+pnpm test
 pnpm build
 pnpm preview
 ```
