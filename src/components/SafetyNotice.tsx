@@ -30,6 +30,11 @@ const toleranceRanges = [
   },
 ];
 
+const copy = 'text-sm leading-relaxed text-supporting';
+const mutedCopy = 'text-sm leading-relaxed text-muted';
+const toleranceHeading = 'Understanding your skin’s tolerance';
+const prerequisite =
+  'Do not use YEOUTH until its finished-product retinol strength is confirmed to be suitable. Prefer verified 0.1–0.2% retinol. If strength is unknown or skin is irritated, replace retinol with recovery. Avoid retinoids during pregnancy or when trying to conceive.';
 const observationWindow =
   'Assess skin during application, the next morning and over the following 24–72 hours. Check again before the next application; irritation can also appear later.';
 const interpretation =
@@ -39,17 +44,10 @@ export function SafetyNotice() {
   return (
     <section className={panel}>
       <h2 className={`${sectionHeading} text-accent`}>Barrier first</h2>
-      <p className="mt-3 text-sm leading-relaxed text-supporting">
-        Do not use YEOUTH until its finished-product retinol strength is
-        confirmed to be suitable. Prefer verified 0.1–0.2% retinol. If strength
-        is unknown or skin is irritated, replace retinol with recovery. Avoid
-        retinoids during pregnancy or when trying to conceive.
-      </p>
-      <h3 className="mt-5 font-semibold">Understanding your skin’s tolerance</h3>
-      <p className="mt-2 text-sm leading-relaxed text-supporting">
-        {observationWindow}
-      </p>
-      <dl className="mt-2 divide-y divide-border text-sm leading-relaxed text-supporting">
+      <p className={`mt-3 ${copy}`}>{prerequisite}</p>
+      <h3 className="mt-5 font-semibold">{toleranceHeading}</h3>
+      <p className={`mt-2 ${copy}`}>{observationWindow}</p>
+      <dl className={`mt-2 divide-y divide-border ${copy}`}>
         {toleranceRanges.map((range) => (
           <div key={range.label} className="py-3">
             <dt className="font-semibold">{range.label}</dt>
@@ -60,7 +58,7 @@ export function SafetyNotice() {
           </div>
         ))}
       </dl>
-      <p className="mt-2 text-sm leading-relaxed text-muted">{interpretation}</p>
+      <p className={`mt-2 ${mutedCopy}`}>{interpretation}</p>
     </section>
   );
 }
