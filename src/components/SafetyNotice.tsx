@@ -11,8 +11,8 @@ export function SafetyNotice() {
         how skin feels over the next few days, not just on application night.
         Pause retinol, BHA and azelaic acid if burning, persistent redness,
         tightness or peeling occurs. Restart one active at a lower frequency
-        only when skin is comfortable again. Avoid retinoids during pregnancy
-        or when trying to conceive.
+        only when skin is comfortable again. Avoid retinoids during pregnancy or
+        when trying to conceive.
       </p>
     </section>
   );

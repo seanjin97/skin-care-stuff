@@ -88,19 +88,31 @@ const mask = {
 export const nights: Record<Night, Step[]> = {
   Azelaic: [
     cleanser,
-    { name: 'Azelaic acid 10%', detail: 'Use only if already tolerated and skin is comfortable; otherwise choose recovery.' },
+    {
+      name: 'Azelaic acid 10%',
+      detail:
+        'Use only if already tolerated and skin is comfortable; otherwise choose recovery.',
+    },
     moisturizer,
   ],
   Recovery: [cleanser, morning[1], moisturizer, mask],
   Retinol: [
     { name: 'Cleanser', detail: 'Allow skin to dry fully.' },
-    { name: 'Moisturizer', detail: 'Apply a thin buffering layer of bland moisturizer and let it settle.' },
+    {
+      name: 'Moisturizer',
+      detail:
+        'Apply a thin buffering layer of bland moisturizer and let it settle.',
+    },
     {
       name: 'Retinol',
       detail:
         'Only use verified low-strength retinol on comfortable skin; otherwise skip to recovery. Spread a thin layer (about a pea for the entire face, or the verified formula’s advised amount). Avoid eyelids, lip corners and nose creases.',
     },
-    { name: 'Moisturizer', detail: 'Apply a second layer of moisturizer. No other treatment actives tonight.' },
+    {
+      name: 'Moisturizer',
+      detail:
+        'Apply a second layer of moisturizer. No other treatment actives tonight.',
+    },
   ],
   BHA: [
     cleanser,
