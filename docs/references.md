@@ -10,7 +10,7 @@ Sources reviewed 2026-12-07.
 - [DermNet: Salicylic acid](https://dermnetnz.org/topics/salicylic-acid) — keratolysis and precautions.
 - [AAD: Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) — avoid overlapping irritating actives.
 
-- [Cleveland Clinic: Retinol](https://my.clevelandclinic.org/health/drugs/23293-retinol) — patch testing, thin application, dry skin, gradual adoption and irritation management.
+- [Cleveland Clinic: Retinol](https://my.clevelandclinic.org/health/treatments/23293-retinol) — patch testing, thin application, dry skin, gradual adoption and irritation management.
 - [Ohio State: Retinoids and improving your skin](https://health.osu.edu/health/skin-and-body/what-retinoids-can-do-for-skin) — gradual introduction and moisturizer before retinoid if irritated.
 - [YEOUTH: Retinol Serum](https://yeouth.com/products/retinol-serum-for-face) — manufacturer directions and FAQ differ; neither verifies pure retinol percentage.
 - [EU SCCS: Opinion on vitamin A (SCCS/1639/21)](https://health.ec.europa.eu/publications/revision-scientific-opinion-sccs157616-vitamin-retinol-retinyl-acetate-retinyl-palmitate_en) — concentration safety context, not an individual tolerance threshold.

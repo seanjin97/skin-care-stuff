@@ -30,7 +30,7 @@ export const phases: {
       'Azelaic',
       'Recovery',
       'Azelaic',
-      'Azelaic',
+      'Recovery',
       'Recovery',
       'Retinol',
     ],

@@ -25,6 +25,21 @@ describe.each(phases)('$title', ({ nights }) => {
     });
   });
 
+  it('includes a recovery day between retinol applications', () => {
+    const retinolDays = nights.flatMap((night, i) =>
+      night === 'Retinol' ? [i] : [],
+    );
+    retinolDays.forEach((day, i) => {
+      const next = retinolDays[(i + 1) % retinolDays.length];
+      const gap = (next - day + 7) % 7 || 7;
+      const between = Array.from(
+        { length: gap - 1 },
+        (_, offset) => nights[(day + offset + 1) % 7],
+      );
+      expect(between).toContain('Recovery');
+    });
+  });
+
   it('keeps BHA at least a night away from retinol', () => {
     nights.forEach((night, i) => {
       if (night === 'BHA')
