@@ -73,6 +73,29 @@ describe('App', () => {
     ]);
   });
 
+  it('keeps tolerance guidance visible when changing phases', async () => {
+    setNow(WEDNESDAY_MORNING);
+    render(<App />);
+
+    const guidance = () => {
+      expect(
+        screen.getByRole('heading', {
+          name: 'Understanding your skin’s tolerance',
+        }),
+      ).toBeDefined();
+      expect(screen.getByText(/Healthy tolerance — Continue/)).toBeDefined();
+      expect(screen.getByText(/Mild irritation — Hold/)).toBeDefined();
+      expect(screen.getByText(/Poor tolerance — Recover/)).toBeDefined();
+      expect(
+        screen.getByText(/Severe reaction — Stop and seek care/),
+      ).toBeDefined();
+    };
+
+    guidance();
+    await userEvent.click(button(/Build tolerance/));
+    guidance();
+  });
+
   it('labels optional steps', async () => {
     setNow(WEDNESDAY_MORNING);
     render(<App />);
