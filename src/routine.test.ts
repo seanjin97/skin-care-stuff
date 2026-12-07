@@ -38,6 +38,38 @@ describe('phase order', () => {
     expect(byTitle('Current routine').nights).not.toContain('Retinol');
   });
 
+  it('introduces retinol once weekly, then twice weekly', () => {
+    expect(
+      byTitle('Establish tolerance').nights.filter((n) => n === 'Retinol'),
+    ).toHaveLength(1);
+    expect(
+      byTitle('Build tolerance').nights.filter((n) => n === 'Retinol'),
+    ).toHaveLength(2);
+  });
+
+  it('keeps recovery between retinol nights when advancing phases', () => {
+    phases.slice(1).forEach((phase, i) => {
+      const previous = phases[i];
+      const last = previous.nights.lastIndexOf('Retinol');
+      const first = phase.nights.indexOf('Retinol');
+      if (last !== -1 && first !== -1) {
+        const between = [
+          ...previous.nights.slice(last + 1),
+          ...phase.nights.slice(0, first),
+        ];
+        expect(between).toContain('Recovery');
+      }
+    });
+  });
+
+  it('keeps retinol days unchanged when adding BHA', () => {
+    const build = byTitle('Build tolerance').nights;
+    const pore = byTitle('Optional pore care').nights;
+    expect(pore.map((n) => n === 'Retinol')).toEqual(
+      build.map((n) => n === 'Retinol'),
+    );
+  });
+
   it('introduces BHA only in the optional pore-care phase', () => {
     const poreCare = phases.indexOf(byTitle('Optional pore care'));
     phases.slice(0, poreCare).forEach((phase) => {

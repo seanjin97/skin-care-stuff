@@ -1,17 +1,17 @@
 # Progression
 
-The site opens in **Establish tolerance** on each page load. Use this phase to introduce a suitable retinol once weekly while skin is comfortable. You can select **Current routine** for the baseline schedule.
+The site opens in **Establish tolerance** on each page load. This is an illustrative plan, not permission to use an unverified product. Until a suitable low-strength retinol is confirmed, select **Current routine** or replace retinol nights with recovery.
 
-| Phase                      | Mon  | Tue  | Wed  | Thu  | Fri  | Sat  | Sun  |
-| -------------------------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Establish (weeks 1–4)      | Rest | AZA  | Rest | AZA  | Rest | AZA  | RET  |
-| Build (weeks 5–8)          | RET  | Rest | AZA  | Rest | RET  | Rest | AZA  |
-| Optional BHA (weeks 9–12+) | RET  | Rest | AZA  | BHA  | Rest | RET  | Rest |
+| Phase                      | Mon  | Tue | Wed  | Thu | Fri | Sat  | Sun |
+| -------------------------- | ---- | --- | ---- | --- | --- | ---- | --- |
+| Establish (weeks 1–4)      | Rest | AZA | Rest | AZA | AZA | Rest | RET |
+| Build (weeks 5–8)          | Rest | RET | Rest | AZA | RET | Rest | AZA |
+| Optional BHA (weeks 9–12+) | Rest | RET | Rest | AZA | RET | Rest | BHA |
 
-- AZA means azelaic acid, RET means retinol, and Rest means hydration and recovery.
-- Week labels are illustrative. Shift days while preserving spacing.
-- Select **Build tolerance** manually only after several weeks without persistent dryness, redness, burning or peeling.
-- If you used retinol on Sunday and then switch to **Build tolerance**, use the recovery routine on the immediately following Monday. Friday is the next scheduled retinol night.
-- Stay at a lower frequency if comfortable. BHA is optional.
-- For irritation, pause or regress per [safety](safety.md). Do not compensate for missed nights.
-- Product strength remains unverified. A prior application does not prove tolerance.
+- AZA means already-tolerated azelaic acid, RET means verified suitable retinol, and Rest means hydration and recovery. Replace AZA with recovery if it stings or dries the skin.
+- Week labels are examples, not deadlines or a clinically validated protocol. Start only with comfortable skin; patch-test a suitable formula first.
+- Assess comfort on application night and over the next few days. Advance manually only after several weeks at the current frequency without persistent dryness, redness, burning or peeling, including on recovery days.
+- Keep at least one full recovery day between retinol applications. Sunday-to-Tuesday provides Monday recovery on the transition to Build; skip Tuesday if not fully comfortable. Never make up missed applications.
+- Twice weekly can be maintained if it meets the goal. If more frequent retinol is needed, consider an additional nonconsecutive night only after sustained tolerance and review of the formula; do not introduce BHA at the same time.
+- BHA is optional, not a milestone. Add only for persistent congestion after several comfortable weeks at a stable retinol frequency; maintain the same retinol nights. Otherwise continue Build.
+- For irritation, pause or regress per [safety](safety.md). A single uneventful application does not establish tolerance.

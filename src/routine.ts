@@ -18,32 +18,32 @@ export const phases: {
   {
     title: 'Current routine',
     period: 'Baseline',
-    note: 'Continue your tolerated routine while confirming the retinol concentration.',
+    note: 'Continue only tolerated products. Until a suitable low-strength retinol is verified, use this phase or recovery nights.',
     nights: Array(7).fill('Azelaic') as Night[],
   },
   {
     title: 'Establish tolerance',
     period: 'Weeks 1–4',
-    note: 'Start retinol once weekly only after confirming a suitable low strength. No BHA yet.',
+    note: 'Illustrative schedule: use verified low-strength retinol once weekly on comfortable skin only. Until verified, replace retinol with recovery. No BHA yet.',
     nights: [
       'Recovery',
       'Azelaic',
       'Recovery',
       'Azelaic',
-      'Recovery',
       'Azelaic',
+      'Recovery',
       'Retinol',
     ],
   },
   {
     title: 'Build tolerance',
     period: 'Weeks 5–8',
-    note: 'Increase to twice weekly only if there is no irritation. If switching after Sunday retinol, keep Monday as recovery. Stay at the previous phase if needed.',
+    note: 'Increase to twice weekly only after several comfortable weeks at the previous frequency. Keep at least one full recovery day between retinol applications; skip a night if needed. No need to advance if the current frequency works.',
     nights: [
+      'Recovery',
       'Retinol',
       'Recovery',
       'Azelaic',
-      'Recovery',
       'Retinol',
       'Recovery',
       'Azelaic',
@@ -52,15 +52,15 @@ export const phases: {
   {
     title: 'Optional pore care',
     period: 'Weeks 9–12+',
-    note: 'Introduce BHA once weekly only if congestion remains and the skin barrier is comfortable.',
+    note: 'Optional, not a required next step. Add BHA only for persistent congestion after several comfortable weeks at a stable retinol frequency. Keep retinol unchanged; replace BHA with recovery if irritated.',
     nights: [
+      'Recovery',
       'Retinol',
       'Recovery',
       'Azelaic',
-      'BHA',
-      'Recovery',
       'Retinol',
       'Recovery',
+      'BHA',
     ],
   },
 ];
@@ -71,7 +71,7 @@ export const morning: Step[] = [
   {
     name: 'Sunblock',
     detail:
-      'Broad-spectrum SPF 50+. Reapply outdoors and after heavy sweating.',
+      'Broad-spectrum SPF 50+. Apply generously; reapply about every two hours outdoors and after swimming or heavy sweating.',
   },
 ];
 const cleanser = { name: 'Cleanser', detail: 'Cleanse gently and pat dry.' };
@@ -88,19 +88,19 @@ const mask = {
 export const nights: Record<Night, Step[]> = {
   Azelaic: [
     cleanser,
-    { name: 'Azelaic acid 10%', detail: 'Your existing tolerated treatment.' },
+    { name: 'Azelaic acid 10%', detail: 'Use only if already tolerated and skin is comfortable; otherwise choose recovery.' },
     moisturizer,
   ],
   Recovery: [cleanser, morning[1], moisturizer, mask],
   Retinol: [
     { name: 'Cleanser', detail: 'Allow skin to dry fully.' },
-    { name: 'Moisturizer', detail: 'Apply a thin buffering layer.' },
+    { name: 'Moisturizer', detail: 'Apply a thin buffering layer of bland moisturizer and let it settle.' },
     {
       name: 'Retinol',
       detail:
-        'Pea-sized amount for the face, following product instructions. Avoid eyelids and corners of nose and mouth.',
+        'Only use verified low-strength retinol on comfortable skin; otherwise skip to recovery. Spread a thin layer (about a pea for the entire face, or the verified formula’s advised amount). Avoid eyelids, lip corners and nose creases.',
     },
-    { name: 'Moisturizer', detail: 'Apply a second protective layer.' },
+    { name: 'Moisturizer', detail: 'Apply a second layer of moisturizer. No other treatment actives tonight.' },
   ],
   BHA: [
     cleanser,
@@ -116,7 +116,7 @@ export const products = [
   ['Azelaic acid 10%', 'Helps with redness, acne and uneven pigmentation.'],
   [
     'YEOUTH Retinol Serum (2.5% marketed version)',
-    'Supports smoother texture and collagen over time. The advertised 2.5% may refer to pure retinol or a complex; actual pure retinol concentration is unconfirmed. Verify suitable strength before further use.',
+    'Supports smoother texture and collagen over time. The marketed 2.5% is not verified as pure retinol in the finished formula. Do not use until the manufacturer confirms a suitable low strength; prefer a verified 0.1–0.2% starter formula.',
   ],
   [
     'Cos De BAHA S2',

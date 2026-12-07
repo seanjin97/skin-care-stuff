@@ -93,7 +93,9 @@ describe('App', () => {
     expect(button(/Establish tolerance/).getAttribute('aria-pressed')).toBe(
       'false',
     );
-    expect(tile('Mon · 7').textContent).toContain('Retinol');
+    expect(tile('Mon · 7').textContent).toContain('Recovery');
+    expect(tile('Tue · 8').textContent).toContain('Retinol');
+    expect(tile('Fri · 11').textContent).toContain('Retinol');
   });
 
   it('keeps the same morning routine in every phase', async () => {
