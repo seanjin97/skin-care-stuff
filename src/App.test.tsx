@@ -68,7 +68,7 @@ describe('App', () => {
     expect(steps()).toEqual([
       expect.stringMatching(/^Cleanser/),
       expect.stringMatching(/^Moisturizer.*buffering/),
-      expect.stringMatching(/^Retinol/),
+      expect.stringMatching(/^COSRX The Retinol 0\.1 Cream/),
       expect.stringMatching(/^Moisturizer.*second/),
     ]);
   });
@@ -129,7 +129,9 @@ describe('App', () => {
       await userEvent.click(button(new RegExp(phase.title)));
       await userEvent.click(button(/Morning/));
       expect(steps()).toEqual(
-        morning.map((step) => `${step.name}${step.detail}`),
+        morning.map(
+          (step) => `${step.name}${step.optional ? ' (optional)' : ''}${step.detail}`,
+        ),
       );
     }
   });
