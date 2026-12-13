@@ -17,5 +17,5 @@ pnpm preview
 - The schedule uses the browser timezone. Each page load starts in Establish tolerance.
 - No acknowledgement gate, checklist or progress tracking.
 - [AGENTS.md](AGENTS.md) indexes the skincare strategy and maintenance rules.
-- YEOUTH retinol strength and overnight mask ingredients remain unconfirmed.
+- Selected products: COSRX The Retinol 0.1 Cream and Torriden DIVE-IN Multi Pad; local pad formula and overnight mask ingredients remain unconfirmed.
 - Check deployment/build status in GitHub Actions.

@@ -18,13 +18,13 @@ export const phases: {
   {
     title: 'Current routine',
     period: 'Baseline',
-    note: 'Continue only tolerated products. Until a suitable low-strength retinol is verified, use this phase or recovery nights.',
+    note: 'Retinol-free baseline. Continue only tolerated products while introducing the pads or preparing to start COSRX retinol.',
     nights: Array(7).fill('Azelaic') as Night[],
   },
   {
     title: 'Establish tolerance',
     period: 'Weeks 1–4',
-    note: 'Illustrative schedule: use verified low-strength retinol once weekly on comfortable skin only. Until verified, replace retinol with recovery. No BHA yet.',
+    note: 'Use COSRX 0.1% retinol once weekly on comfortable skin after patch testing. Introduce the pads separately first; skip retinol if irritated. No BHA yet.',
     nights: [
       'Recovery',
       'Azelaic',
@@ -64,9 +64,15 @@ export const phases: {
     ],
   },
 ];
+const hydratingPad: Step = {
+  name: 'Torriden DIVE-IN Multi Pad',
+  detail:
+    'Start 2–3 times weekly total, then up to once daily if tolerated. Place on dry areas for 3–5 minutes, remove before drying, and pat in essence. Use clean tweezers; avoid rubbing and the eye area. Skip if irritated or already used today.',
+  optional: true,
+};
 export const morning: Step[] = [
   { name: 'Cleanser', detail: 'Gentle cleanse.' },
-  { name: 'Hyaluronic acid', detail: 'Apply to slightly damp skin.' },
+  hydratingPad,
   { name: 'Moisturizer', detail: 'Light on the T-zone, more on dry cheeks.' },
   {
     name: 'Sunblock',
@@ -95,7 +101,7 @@ export const nights: Record<Night, Step[]> = {
     },
     moisturizer,
   ],
-  Recovery: [cleanser, morning[1], moisturizer, mask],
+  Recovery: [cleanser, hydratingPad, moisturizer, mask],
   Retinol: [
     { name: 'Cleanser', detail: 'Allow skin to dry fully.' },
     {
@@ -104,14 +110,14 @@ export const nights: Record<Night, Step[]> = {
         'Apply a thin buffering layer of bland moisturizer and let it settle.',
     },
     {
-      name: 'Retinol',
+      name: 'COSRX The Retinol 0.1 Cream',
       detail:
-        'Only use verified low-strength retinol on comfortable skin; otherwise skip to recovery. Spread a thin layer (about a pea for the entire face, or the verified formula’s advised amount). Avoid eyelids, lip corners and nose creases.',
+        'Use 0.1% retinol only on comfortable, intact skin. Start with a small amount as directed on the package; spread thinly, using no more than about a pea for the entire face. Avoid eyelids, lip corners and nose creases. Skip if irritated.',
     },
     {
       name: 'Moisturizer',
       detail:
-        'Apply a second layer of moisturizer. No other treatment actives tonight.',
+        'Apply a second layer of moisturizer. No pads, azelaic acid or BHA tonight.',
     },
   ],
   BHA: [
@@ -120,21 +126,23 @@ export const nights: Record<Night, Step[]> = {
       name: 'Cos De BAHA S2 · 2% BHA',
       detail: 'Thin layer on congested areas, especially the T-zone.',
     },
-    morning[1],
     moisturizer,
   ],
 };
 export const products = [
   ['Azelaic acid 10%', 'Helps with redness, acne and uneven pigmentation.'],
   [
-    'YEOUTH Retinol Serum (2.5% marketed version)',
-    'Supports smoother texture and collagen over time. The marketed 2.5% is not verified as pure retinol in the finished formula. Do not use until the manufacturer confirms a suitable low strength; prefer a verified 0.1–0.2% starter formula.',
+    'COSRX The Retinol 0.1 Cream',
+    'Manufacturer lists 0.1% retinol. Introduce gradually for texture and tone; use the buffered evening routine. Follow package storage instructions.',
   ],
   [
     'Cos De BAHA S2',
     '2% salicylic acid helps unclog pores. Optional later addition.',
   ],
-  ['Hyaluronic acid', 'Humectant that supports hydration.'],
+  [
+    'Torriden DIVE-IN Multi Pad',
+    'Hydrating pad with hyaluronic acid, panthenol and allantoin. Published formula also lists gluconolactone (PHA) and botanical extracts; check your pack. Use gently on comfortable skin only, not on treatment nights.',
+  ],
   ['Moisturizer', 'Reduces moisture loss and supports barrier function.'],
   ['Sunblock', 'Protects against UV damage and worsening pigmentation.'],
   [

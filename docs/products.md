@@ -1,21 +1,20 @@
 # Products
 
-| Product              | Role               | Verification                                                                |
-| -------------------- | ------------------ | --------------------------------------------------------------------------- |
-| Azelaic acid 10%     | Tone, blemishes    | User-reported strength                                                      |
-| YEOUTH Retinol Serum | Texture, tone      | 2.5% marketed version (user-confirmed); pure retinol percentage unconfirmed |
-| Cos De BAHA S2       | Pore care          | User-reported 2% salicylic acid                                             |
-| Hyaluronic acid      | Hydration          | Formula unspecified                                                         |
-| Moisturizer          | Barrier support    | Formula unspecified                                                         |
-| Sunblock             | UV protection      | Formula unspecified; target broad-spectrum SPF 50+                          |
-| Overnight mask       | Optional hydration | Ingredients unconfirmed                                                     |
+| Product                     | Role               | Verification                                                 |
+| --------------------------- | ------------------ | ------------------------------------------------------------ |
+| Azelaic acid 10%            | Tone, blemishes    | User-reported strength                                       |
+| COSRX The Retinol 0.1 Cream | Texture, tone      | Manufacturer lists retinol 0.1%                              |
+| Cos De BAHA S2              | Pore care          | User-reported 2% salicylic acid                              |
+| Torriden DIVE-IN Multi Pad  | Hydration          | Manufacturer lists five forms of hyaluronic acid; check pack |
+| Moisturizer                 | Barrier support    | Formula unspecified                                          |
+| Sunblock                    | UV protection      | Formula unspecified; target broad-spectrum SPF 50+           |
+| Overnight mask              | Optional hydration | Ingredients unconfirmed                                      |
 
-- YEOUTH is marketed as 2.5%; whether this is pure retinol by weight or a diluted complex is not confirmed. Do not equate the advertised value with the finished-product pure retinol concentration.
-- Manufacturer confirmation is needed before further use; ask for pure retinol by weight in the finished formula for the specific product/batch. No verified evidence supports assigning a different exact percentage.
-- YEOUTH's current product page lists retinol but no percentage; its directions describe damp-skin application while its FAQ recommends dry skin and allows moisturizer buffering. The conservative dry-skin sandwich is a project choice for a verified suitable formula, not an endorsement of the unverified serum.
-- The EU SCCS assessed 0.3% retinol equivalents as safe for non-body-lotion cosmetics; this is a population-level safety benchmark, not a guarantee of individual tolerance or a statement of Singapore law. If the advertised 2.5% is confirmed as pure retinol, do not use it for this beginner plan.
-- YEOUTH lists sodium hyaluronate, vitamin E and aloe; these do not guarantee tolerance.
-- Do not infer pure retinol percentage from ingredient order or retailer claims.
-- Prefer verified low-strength retinol (e.g. 0.1–0.2%) for sensitive skin; confirm actual strength before further use.
+- COSRX The Retinol 0.1 Cream replaces YEOUTH as the selected starter retinol. COSRX lists 0.1% retinol in the finished formula; follow the package directions and storage instructions.
+- The earlier YEOUTH serum's marketed 2.5% was not verified as pure retinol; it is no longer part of the routine.
+- Torriden DIVE-IN Multi Pad replaces the separate hyaluronic acid serum. It contains humectants, panthenol and allantoin. The US manufacturer list also includes gluconolactone (PHA), witch hazel and tea tree extract; concentrations and exfoliating effect are not established. Check the actual package for formula variations.
+- Introduce the pads separately from retinol; avoid friction and use only on comfortable skin. Skip pads on treatment evenings and during irritation.
+- Hydration from pads is optional if moisturizer is sufficient. No separate hyaluronic acid serum is needed.
 - Confirm mask is hydrating and free of exfoliating acids/retinoids before incorporating.
 - No new purchases unless there is an unmet need or safety issue.
+- See [references](references.md) for manufacturer sources.

@@ -20,7 +20,7 @@ const toleranceRanges = [
     symptoms:
       'Persistent redness or other colour changes, burning, itching, tightness or peeling; or your usual moisturizer starts stinging.',
     action:
-      'Pause retinol, BHA and azelaic acid. Use gentle cleanser, bland moisturizer and sunscreen. Restart one active at a lower frequency only after full recovery. Seek advice if symptoms persist or recur.',
+      'Pause retinol, BHA, azelaic acid and pads. Use gentle cleanser, bland moisturizer and sunscreen. Restart one active at a lower frequency only after full recovery. Seek advice if symptoms persist or recur.',
   },
   {
     label: '04 · Severe reaction — Stop and seek care',
@@ -34,7 +34,7 @@ const copy = 'text-sm leading-relaxed text-supporting';
 const mutedCopy = 'text-sm leading-relaxed text-muted';
 const toleranceHeading = 'Understanding your skin’s tolerance';
 const prerequisite =
-  'Do not use YEOUTH until its finished-product retinol strength is confirmed to be suitable. Prefer verified 0.1–0.2% retinol. If strength is unknown or skin is irritated, replace retinol with recovery. Avoid retinoids during pregnancy or when trying to conceive.';
+  'COSRX The Retinol 0.1 Cream is the selected starter formula. Patch-test new products separately; do not start the pads and retinol together. If skin is irritated, skip both and use bland recovery care. Avoid retinoids during pregnancy or when trying to conceive.';
 const observationWindow =
   'Assess skin during application, the next morning and over the following 24–72 hours. Check again before the next application; irritation can also appear later.';
 const interpretation =

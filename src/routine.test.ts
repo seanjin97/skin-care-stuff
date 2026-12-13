@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { phases, type Night } from './routine';
+import { morning, nights, phases, products, type Night } from './routine';
 
 // Treatment rules from CLAUDE.md and docs/strategy.md, checked against the
 // schedule data so routine edits cannot silently break them.
@@ -49,7 +49,7 @@ describe.each(phases)('$title', ({ nights }) => {
 });
 
 describe('phase order', () => {
-  it('holds retinol until the retinol concentration is confirmed', () => {
+  it('keeps the baseline phase retinol-free', () => {
     expect(byTitle('Current routine').nights).not.toContain('Retinol');
   });
 
@@ -90,5 +90,37 @@ describe('phase order', () => {
     phases.slice(0, poreCare).forEach((phase) => {
       expect(phase.nights).not.toContain('BHA');
     });
+  });
+});
+
+describe('selected products', () => {
+  const pad = 'Torriden DIVE-IN Multi Pad';
+  const retinol = 'COSRX The Retinol 0.1 Cream';
+
+  it('uses optional hydrating pads in the morning and on recovery nights', () => {
+    for (const steps of [morning, nights.Recovery]) {
+      expect(steps.find((step) => step.name === pad)?.optional).toBe(true);
+    }
+  });
+
+  it('keeps pads out of treatment evenings', () => {
+    for (const night of ['Azelaic', 'Retinol', 'BHA'] as const) {
+      expect(nights[night].map((step) => step.name)).not.toContain(pad);
+    }
+  });
+
+  it('sandwiches the selected retinol between moisturizer layers', () => {
+    expect(nights.Retinol.map((step) => step.name)).toEqual([
+      'Cleanser',
+      'Moisturizer',
+      retinol,
+      'Moisturizer',
+    ]);
+  });
+
+  it('lists both selected products in the product library', () => {
+    expect(products.map(([name]) => name)).toEqual(
+      expect.arrayContaining([pad, retinol]),
+    );
   });
 });
