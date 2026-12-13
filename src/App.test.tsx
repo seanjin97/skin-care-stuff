@@ -130,7 +130,8 @@ describe('App', () => {
       await userEvent.click(button(/Morning/));
       expect(steps()).toEqual(
         morning.map(
-          (step) => `${step.name}${step.optional ? ' (optional)' : ''}${step.detail}`,
+          (step) =>
+            `${step.name}${step.optional ? ' (optional)' : ''}${step.detail}`,
         ),
       );
     }
